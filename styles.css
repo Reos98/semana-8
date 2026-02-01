@@ -1,0 +1,10 @@
+/* Ejemplo: Personalizar el botón de éxito con un degradado */
+.btn-success {
+    background: linear-gradient(45deg, #28a745, #1e7e34);
+    border: none;
+    transition: transform 0.2s;
+}
+
+.btn-success:hover {
+    transform: scale(1.05);
+}
